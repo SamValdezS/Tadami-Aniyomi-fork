@@ -157,7 +157,7 @@ private fun cachedGlowContourZonedPaths(size: Size): GlowContourZonedPaths {
 private val VOID_RED_CHROMATIC_RED_BRUSH = SolidColor(Color(0xFFFF003C))
 private val VOID_RED_CHROMATIC_CRIMSON_BRUSH = SolidColor(Color(0xFF8B0000))
 private val LILITH_SELECTION_RED = Color(0xFFE0102A)
-private val LILITH_SELECTION_CAMEL = Color(0xFFC19A6B)
+private val LILITH_SELECTION_CAMEL = Color(0xFFF2C879)
 private val LILITH_ACCENT_DARK = Color(0xFFB0003C)
 private val LILITH_ACCENT_LIGHT = Color(0xFF6E0024)
 
