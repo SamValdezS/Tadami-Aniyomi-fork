@@ -726,9 +726,6 @@ private fun GlowContourLibraryCard(
         resolveActiveAuraPalette(enabledAuras)?.gradientColors
     }
     val isVoidRedAura = remember(enabledAuras) { enabledAuras.contains("aura_void_broadcast_red") }
-    val selectionPalette = remember(auraColors, colors.accent) {
-        resolveGlowContourSelectionPalette(auraColors?.firstOrNull() ?: colors.accent)
-    }
     // H4: the transition used to be created unconditionally per card even with the void-red
     // aura off - one wasted frame tick, one wasted card recomposition and ~6 allocations per
     // item bind. Conditional composable calls are legal; burstState re-keys on isVoidRedAura.
@@ -791,6 +788,11 @@ private fun GlowContourLibraryCard(
             val shellBoundsLeft = zones.shellPath.getBounds().left
             val selectedOuterStroke = Stroke(width = 6.dp.toPx())
             val selectedInnerStroke = Stroke(width = 2.5.dp.toPx())
+            val selectedVeil = if (colors.isDark) {
+                Color.White.copy(alpha = 0.18f)
+            } else {
+                Color.Black.copy(alpha = 0.18f)
+            }
             // H5: was built inside onDrawWithContent (per frame, including a getBounds
             // call) while its selected-stroke sibling was already hoisted here.
             val auraStrokeBrush = auraColors?.let { auraPalette ->
@@ -887,16 +889,16 @@ private fun GlowContourLibraryCard(
                 if (isSelected) {
                     drawPath(
                         path = zones.shellPath,
-                        color = selectionPalette.veil,
+                        color = selectedVeil,
                     )
                     drawPath(
                         path = zones.shellPath,
-                        color = selectionPalette.halo,
+                        color = Color.Black.copy(alpha = 0.55f),
                         style = selectedOuterStroke,
                     )
                     drawPath(
                         path = zones.shellPath,
-                        color = selectionPalette.ring,
+                        color = Color.White,
                         style = selectedInnerStroke,
                     )
                 }
@@ -962,14 +964,14 @@ private fun GlowContourLibraryCard(
                     .align(Alignment.Center)
                     .size(30.dp)
                     .clip(CircleShape)
-                    .background(selectionPalette.badgeFill)
-                    .border(1.5.dp, selectionPalette.ring, CircleShape),
+                    .background(Color.Black.copy(alpha = 0.65f))
+                    .border(1.5.dp, Color.White, CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     imageVector = Icons.Filled.Check,
                     contentDescription = null,
-                    tint = selectionPalette.badgeIcon,
+                    tint = Color.White,
                     modifier = Modifier.size(18.dp),
                 )
             }
@@ -1460,34 +1462,3 @@ private data class JewelVisualSpec(
     val iconAlpha: Float,
     val iconSize: androidx.compose.ui.unit.Dp,
 )
-
-private data class GlowContourSelectionPalette(
-    val ring: Color,
-    val halo: Color,
-    val veil: Color,
-    val badgeFill: Color,
-    val badgeIcon: Color,
-)
-
-private fun resolveGlowContourSelectionPalette(base: Color): GlowContourSelectionPalette {
-    val brightness = 0.299f * base.red + 0.587f * base.green + 0.114f * base.blue
-    val light = androidx.compose.ui.graphics.lerp(base, Color.White, 0.7f)
-    val dark = androidx.compose.ui.graphics.lerp(base, Color.Black, 0.65f)
-    return if (brightness > 0.5f) {
-        GlowContourSelectionPalette(
-            ring = dark,
-            halo = light.copy(alpha = 0.75f),
-            veil = base.copy(alpha = 0.2f),
-            badgeFill = dark.copy(alpha = 0.9f),
-            badgeIcon = light,
-        )
-    } else {
-        GlowContourSelectionPalette(
-            ring = light,
-            halo = dark.copy(alpha = 0.75f),
-            veil = base.copy(alpha = 0.2f),
-            badgeFill = dark.copy(alpha = 0.9f),
-            badgeIcon = light,
-        )
-    }
-}
