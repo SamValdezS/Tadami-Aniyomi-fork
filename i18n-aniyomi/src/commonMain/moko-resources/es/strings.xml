@@ -3878,8 +3878,8 @@
 <string name="winter_nengajo_save_postcard">Guardar postal</string>
 <string name="winter_nengajo_save_failed">No se pudo guardar la postal</string>
 <string name="winter_nengajo_greet_friend">Saludar a un amigo</string>
-<string name="winter_nengajo_flip_back">Ver el reverso</string>
-<string name="winter_nengajo_flip_front">Ver el anverso</string>
+<string name="winter_nengajo_flip_back">Ver la parte trasera</string>
+<string name="winter_nengajo_flip_front">Ver la parte delantera</string>
 <string name="winter_nengajo_pure_art">Solo arte</string>
 <string name="winter_nengajo_return_text">Volver al texto</string>
 <string name="winter_nengajo_try_theme">Probar el tema</string>
@@ -4315,7 +4315,7 @@
 <string name="winter_m_dialog_059">«Que el primer amanecer del año ilumine tus sueños más audaces.»</string>
 <string name="winter_m_dialog_060">Dicen que quien saluda el primer amanecer sobre el Fuji lleva su resplandor todo el año. Que esta suave brasa de la Cabra de Fuego caliente tus sueños en cada noche de invierno.</string>
 <string name="winter_m_dialog_061">Una primera página en blanco. Que %1$s traiga una historia por la que valga la pena quedarse despierto hasta el amanecer.</string>
-<string name="winter_m_dialog_062">Volver al anverso</string>
+<string name="winter_m_dialog_062">Volver a la parte delantera</string>
 <string name="winter_m_dialog_063">CABRA DE FUEGO · %1$s</string>
 <string name="winter_m_dialog_064">Vol. I</string>
 <string name="winter_m_dialog_065">edición</string>
@@ -4535,7 +4535,7 @@
 <string name="winter_pal_yr_warm">Un año de tardes cálidas</string>
 <string name="winter_pal_yr_one">Un año de una sola historia</string>
 <string name="winter_pal_yr_fav">Un año de historias favoritas</string>
-<string name="winter_pal_sub_new">Abre tu primera historia y márcala en el reverso</string>
+<string name="winter_pal_sub_new">Abre tu primera historia y márcala en la parte trasera</string>
 <string name="winter_pal_sub_top">Historia del año: «%1$s»</string>
 <string name="winter_pal_sub_peak">pico %1$s</string>
 <string name="winter_pal_sub_empty">Tardes tranquilas, historias favoritas y un toque de magia invernal</string>
@@ -4671,8 +4671,8 @@
 <string name="winter_rewind_studio_eyebrow">LICENCIA TADAMI · 3D</string>
 <string name="winter_rewind_studio_hint">Arrastra para inclinar · toca para girar</string>
 <string name="winter_rewind_studio_hint_eink">Toca para cambiar de lado</string>
-<string name="winter_rewind_studio_front">Anverso</string>
-<string name="winter_rewind_studio_back">Reverso</string>
+<string name="winter_rewind_studio_front">Parte delantera</string>
+<string name="winter_rewind_studio_back">Parte trasera</string>
 <string name="winter_rewind_studio_mood_yorknew">Yorknew</string>
 <string name="winter_rewind_studio_mood_manga">Manga</string>
 <string name="winter_rewind_studio_mood_eink">E-Ink</string>
