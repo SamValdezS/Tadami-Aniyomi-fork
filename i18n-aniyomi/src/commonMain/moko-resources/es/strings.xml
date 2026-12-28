@@ -1462,6 +1462,12 @@
     <string name="aurora_nickname_effect_cloud">Nube</string>
     <string name="aurora_nickname_effect_flowers">Flores</string>
     <string name="aurora_nickname_effect_glitch_rune_red">Runa de interferencia (carmesí)</string>
+    <string name="aurora_nickname_effect_aurora_crown">Corona de aurora (Tesoro)</string>
+    <string name="aurora_nickname_effect_glitch_rune">Runa de interferencia (Tesoro)</string>
+    <string name="aurora_nickname_effect_cipher">Sello cifrado (Tesoro)</string>
+    <string name="aurora_nickname_effect_trinity_prism">Prisma de la Trinidad (Tesoro)</string>
+    <string name="aurora_nickname_effect_shadow_crown">Corona de sombras (Tesoro)</string>
+    <string name="aurora_nickname_effect_rank_sigils">Sellos de rango (Tesoro)</string>
     <string name="aurora_nickname_effect_hearts">Corazones</string>
     <string name="aurora_nickname_effect_kawaii">Kawaii</string>
     <string name="aurora_nickname_effect_moon">Luna</string>
