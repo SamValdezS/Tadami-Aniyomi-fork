@@ -267,6 +267,7 @@ class UnlockableManager(
             "theme_void_red" -> MR.strings.unlockable_theme_void_red
             "theme_AURORA_PRIME" -> MR.strings.unlockable_theme_AURORA_PRIME
             "theme_LATTICE_PROTOCOL" -> MR.strings.unlockable_theme_LATTICE_PROTOCOL
+            "theme_YELLOW_BLACK_SOVEREIGN" -> MR.strings.unlockable_theme_YELLOW_BLACK_SOVEREIGN
 
             // Badges
             "badge_achievement_master" -> MR.strings.unlockable_badge_achievement_master
@@ -286,18 +287,21 @@ class UnlockableManager(
             "aura_shadow_monarch" -> MR.strings.unlockable_aura_shadow_monarch
             "aura_ascendant_gold" -> MR.strings.unlockable_aura_ascendant_gold
             "aura_void_broadcast_red" -> MR.strings.unlockable_aura_void_broadcast_red
+            "aura_spirit_vision" -> MR.strings.unlockable_aura_spirit_vision
 
             // Profile presets
             "profile_nickname_effect_aurora_crown" -> MR.strings.unlockable_profile_nickname_effect_aurora_crown
             "profile_nickname_effect_glitch_rune" -> MR.strings.unlockable_profile_nickname_effect_glitch_rune
             "profile_nickname_effect_cipher" -> MR.strings.unlockable_profile_nickname_effect_cipher
             "profile_nickname_effect_glitch_rune_red" -> MR.strings.unlockable_profile_nickname_effect_glitch_rune_red
+            "profile_desfase_era" -> MR.strings.unlockable_profile_desfase_era
 
             // Avatar presets
             "avatar_frame_neon" -> MR.strings.unlockable_avatar_frame_neon
             "avatar_frame_hologram" -> MR.strings.unlockable_avatar_frame_hologram
             "avatar_frame_prismatic" -> MR.strings.unlockable_avatar_frame_prismatic
             "avatar_frame_glitch_red" -> MR.strings.unlockable_avatar_frame_glitch_red
+            "avatar_crimson_astrolabe" -> MR.strings.unlockable_avatar_crimson_astrolabe
 
             // Home presets
             "home_badge_orbit" -> MR.strings.unlockable_home_badge_orbit
@@ -313,6 +317,10 @@ class UnlockableManager(
             "special_tab_glow" -> MR.strings.unlockable_special_tab_glow
             "special_navbar_aurora_celestial" -> MR.strings.unlockable_special_navbar_aurora_celestial
             "special_navbar_lattice_circuit" -> MR.strings.unlockable_special_navbar_lattice_circuit
+            "special_pale_fog" -> MR.strings.unlockable_special_pale_fog
+
+            // Titles
+            "title_out_of_era" -> MR.strings.unlockable_title_out_of_era
             else -> null
         }
     }

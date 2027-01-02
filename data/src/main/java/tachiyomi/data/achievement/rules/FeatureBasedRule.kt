@@ -45,6 +45,9 @@ class FeatureBasedRule(
             "persistent_clicker" -> {
                 event.feature == AchievementEvent.Feature.LOGO_CLICK
             }
+            "secret_crystal_gaze" -> {
+                event.feature == AchievementEvent.Feature.LOGO_CLICK
+            }
             "secret_hall_unlocked" -> {
                 event.feature == AchievementEvent.Feature.SECRET_HALL_UNLOCKED
             }
@@ -89,6 +92,9 @@ class FeatureBasedRule(
                 context.getFeatureCount(AchievementEvent.Feature.THEME_CHANGE)
             }
             "persistent_clicker" -> {
+                context.getFeatureCount(AchievementEvent.Feature.LOGO_CLICK)
+            }
+            "secret_crystal_gaze" -> {
                 context.getFeatureCount(AchievementEvent.Feature.LOGO_CLICK)
             }
             "secret_hall_unlocked" -> {

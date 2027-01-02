@@ -72,6 +72,13 @@ private val auraPalettes = listOf(
         accentColor = Color(0xFFFFE08A),
         gradientColors = listOf(Color(0xFFFFF8D6), Color(0xFFFFD36E), Color(0xFFFFA726)),
     ),
+    AuraPalette(
+        id = "aura_spirit_vision",
+        titleRes = MR.strings.unlockable_aura_spirit_vision,
+        descriptionRes = MR.strings.unlockable_aura_spirit_vision_desc,
+        accentColor = Color(0xFFC4A25A),
+        gradientColors = listOf(Color(0xFF232A4D), Color(0xFF5C6890), Color(0xFF9EA5C0)),
+    ),
 )
 
 private val auraPriority = listOf(
@@ -83,6 +90,7 @@ private val auraPriority = listOf(
     "aura_harem",
     "aura_matrix",
     "aura_level_up",
+    "aura_spirit_vision",
 )
 
 internal fun resolveAuraPalette(id: String): AuraPalette? {

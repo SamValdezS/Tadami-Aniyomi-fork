@@ -80,7 +80,8 @@ internal fun NicknameEffectPreset.isTreasury(): Boolean =
         this == NicknameEffectPreset.Cipher ||
         this == NicknameEffectPreset.TrinityPrism ||
         this == NicknameEffectPreset.ShadowCrown ||
-        this == NicknameEffectPreset.RankSigils
+        this == NicknameEffectPreset.RankSigils ||
+        this == NicknameEffectPreset.EraEcho
 
 private val GLITCH_NOISE_CHARS = charArrayOf('█', '▓', '░', '▰', '§', '⟡', '⌬', '⚡', '✖', '▚', '▞', '▩')
 
@@ -199,6 +200,7 @@ internal fun AnimatedNicknameOverlay(
         NicknameEffectPreset.TrinityPrism -> TrinityPrismEffect(text, nicknameStyle, modifier)
         NicknameEffectPreset.ShadowCrown -> ShadowCrownEffect(text, nicknameStyle, modifier)
         NicknameEffectPreset.RankSigils -> RankSigilsEffect(text, nicknameStyle, modifier)
+        NicknameEffectPreset.EraEcho -> EraEchoEffect(text, nicknameStyle, modifier)
         else -> StaticNicknameText(text, nicknameStyle, modifier)
     }
 }
@@ -346,6 +348,7 @@ private fun applyNicknameEffect(text: String, effect: NicknameEffectPreset): Str
         NicknameEffectPreset.TrinityPrism -> text
         NicknameEffectPreset.ShadowCrown -> text
         NicknameEffectPreset.RankSigils -> text
+        NicknameEffectPreset.EraEcho -> text
     }
 }
 
@@ -1221,6 +1224,78 @@ private fun RankSigilsEffect(
             style = baseStyle.copy(
                 color = Color(0xFFFFE08A),
             ),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}
+
+@Composable
+private fun EraEchoEffect(
+    text: String,
+    nicknameStyle: NicknameStyle,
+    modifier: Modifier = Modifier,
+) {
+    val context = LocalContext.current
+    // Battery saver pauses the drifting echo (matches special-background gating).
+    val powerManager = remember(context) {
+        context.getSystemService(android.content.Context.POWER_SERVICE) as? android.os.PowerManager
+    }
+    if (powerManager?.isPowerSaveMode == true) {
+        StaticNicknameText(text, nicknameStyle, modifier)
+        return
+    }
+    val colors = AuroraTheme.colors
+    val textColor = resolveNicknameColor(nicknameStyle.color, nicknameStyle.customColorHex, colors)
+    val transition = rememberInfiniteTransition(label = "era_echo")
+    val timeState = transition.animateFloat(
+        initialValue = 0f,
+        targetValue = 1f,
+        animationSpec = infiniteRepeatable(tween(8000, easing = LinearEasing)),
+        label = "era_echo_cycle",
+    )
+    val baseStyle = MaterialTheme.typography.headlineSmall.copy(
+        fontFamily = nicknameStyle.font.fontRes?.let { FontFamily(Font(it)) },
+        fontWeight = FontWeight.Black,
+        fontSize = nicknameStyle.fontSize.coerceIn(14, 36).sp,
+        lineHeight = (nicknameStyle.fontSize.coerceIn(14, 36) + 2).sp,
+    )
+    val echoColor = Color(0xFF9EA5B0) // fog gray
+    Box(modifier = modifier) {
+        Text(
+            text = text,
+            style = baseStyle.copy(color = echoColor),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.offset {
+                val t = timeState.value
+                val inWindow = t in 0.30f..0.42f
+                if (!inWindow) {
+                    IntOffset(0, 0)
+                } else {
+                    val progress = (t - 0.30f) / 0.12f
+                    val alpha = sin(progress * PI.toFloat()) * 0.16f
+                    val dx = cos(t * 2 * PI.toFloat()) * 1.6f
+                    val dy = sin(t * 1.4f * PI.toFloat()) * 1.2f
+                    IntOffset(
+                        (dx * alpha * 6f).dp.roundToPx(),
+                        (dy * alpha * 6f).dp.roundToPx(),
+                    )
+                }
+            }.graphicsLayer {
+                val t = timeState.value
+                val inWindow = t in 0.30f..0.42f
+                if (inWindow) {
+                    val progress = (t - 0.30f) / 0.12f
+                    alpha = sin(progress * PI.toFloat()) * 0.16f
+                } else {
+                    alpha = 0f
+                }
+            },
+        )
+        Text(
+            text = text,
+            style = baseStyle.copy(color = textColor),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
@@ -2200,6 +2275,61 @@ internal fun AvatarFrameDecorations(
 
                                     drawPrismaticGlint(fx, fy, 6.dp.toPx(), alpha)
                                 }
+                            }
+                        },
+                )
+            }
+            "crimson_astrolabe" -> {
+                // Crimson Astrolabe frame (Treasury, secret_crystal_gaze):
+                // double aged-gold/bronze border with a slow orbital ring and crimson beads.
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .drawWithContent {
+                            drawContent()
+
+                            val center = Offset(size.width / 2f, size.height / 2f)
+                            val radius = size.minDimension / 2f - 2.dp.toPx()
+                            val agedGold = Color(0xFFC4A25A)
+                            val bronze = Color(0xFF7A5C33)
+                            val crimson = Color(0xFFB23A42)
+                            val deepCrimson = Color(0xFF8A2428)
+                            val spin = spinState.value
+                            val pulse = pulseState.value
+
+                            // Double thin border: aged-gold outer + bronze inner
+                            drawCircle(
+                                color = agedGold.copy(alpha = 0.80f),
+                                radius = radius,
+                                center = center,
+                                style = Stroke(width = 1.2.dp.toPx()),
+                            )
+                            drawCircle(
+                                color = bronze.copy(alpha = 0.65f),
+                                radius = radius - 2.2.dp.toPx(),
+                                center = center,
+                                style = Stroke(width = 0.8.dp.toPx()),
+                            )
+
+                            // Three crimson beads orbiting slowly (120° apart) with soft halos
+                            val orbitRadius = radius - 4.5.dp.toPx()
+                            repeat(3) { index ->
+                                val angle = Math.toRadians((spin + index * 120f).toDouble())
+                                val bead = Offset(
+                                    center.x + cos(angle).toFloat() * orbitRadius,
+                                    center.y + sin(angle).toFloat() * orbitRadius,
+                                )
+                                val beadColor = if (index == 0) crimson else deepCrimson
+                                drawCircle(
+                                    color = beadColor.copy(alpha = 0.25f * pulse),
+                                    radius = 3.2.dp.toPx(),
+                                    center = bead,
+                                )
+                                drawCircle(
+                                    color = beadColor.copy(alpha = 0.85f),
+                                    radius = 1.6.dp.toPx(),
+                                    center = bead,
+                                )
                             }
                         },
                 )

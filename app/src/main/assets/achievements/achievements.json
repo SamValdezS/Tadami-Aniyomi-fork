@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "achievements": [
     {
       "id": "first_chapter",
@@ -3222,6 +3222,127 @@
           "description": "Permanent seasonal Tadami app icon"
         }
       ]
+    },
+    {
+      "id": "secret_empty_chair",
+      "type": "streak",
+      "category": "both",
+      "threshold": 5,
+      "points": 100,
+      "title": "The Empty Chair",
+      "description": "Keep a 5-day streak without missing a single day",
+      "badge_icon": "ic_badge_week_warrior",
+      "is_hidden": true,
+      "is_secret": true,
+      "rarity": "rare",
+      "tags": [
+        "secret",
+        "streak"
+      ],
+      "season": null,
+      "rewards": [
+        {
+          "type": "TITLE",
+          "id": "title_out_of_era",
+          "title": "Out of Era",
+          "description": "The one who does not belong to this era"
+        }
+      ],
+      "hint": "An empty chair waits in silence..."
+    },
+    {
+      "id": "secret_crystal_gaze",
+      "type": "feature_based",
+      "category": "secret",
+      "threshold": 25,
+      "points": 150,
+      "title": "The Crystal Gazes Back",
+      "description": "Click the app logo 25 times",
+      "badge_icon": "ic_badge_persistent",
+      "is_hidden": true,
+      "is_secret": true,
+      "rarity": "epic",
+      "tags": [
+        "secret",
+        "feature_based"
+      ],
+      "season": null,
+      "rewards": [
+        {
+          "type": "SPECIAL",
+          "id": "avatar_crimson_astrolabe",
+          "title": "Crimson Astrolabe",
+          "description": "Double aged-gold frame with a slow orbital ring and crimson beads"
+        }
+      ],
+      "hint": "The crystal always gives back the gaze."
+    },
+    {
+      "id": "secret_veil_watcher",
+      "type": "quantity",
+      "category": "both",
+      "threshold": 300,
+      "points": 200,
+      "title": "Watcher of the Veil",
+      "description": "Read or watch 300 chapters or episodes in total",
+      "badge_icon": "ic_badge_inkwell",
+      "is_hidden": true,
+      "is_secret": true,
+      "rarity": "epic",
+      "tags": [
+        "secret",
+        "quantity",
+        "both"
+      ],
+      "season": null,
+      "rewards": [
+        {
+          "type": "AURA",
+          "id": "aura_spirit_vision",
+          "title": "Spirit Vision Aura",
+          "description": "Cold pale indigo spectrum with a subtle aged-gold halo"
+        },
+        {
+          "type": "SPECIAL",
+          "id": "profile_desfase_era",
+          "title": "Out-of-Era Echo Nickname Effect",
+          "description": "A translucent fog-gray echo of your nickname drifts out of phase"
+        }
+      ],
+      "hint": "Sometimes the veil does not part by force, but by looking where no one looks."
+    },
+    {
+      "id": "secret_final_seat",
+      "type": "meta",
+      "category": "both",
+      "threshold": 40,
+      "points": 400,
+      "title": "The Final Seat",
+      "description": "Unlock 40 achievements",
+      "badge_icon": "ic_badge_master",
+      "is_hidden": true,
+      "is_secret": true,
+      "rarity": "mythic",
+      "tags": [
+        "secret",
+        "meta"
+      ],
+      "season": null,
+      "rewards": [
+        {
+          "type": "THEME",
+          "id": "theme_YELLOW_BLACK_SOVEREIGN",
+          "title": "Sovereign of Yellow and Black",
+          "description": "Victorian fog, tarot gold, and the silence between eras"
+        },
+        {
+          "type": "SPECIAL",
+          "id": "special_pale_fog",
+          "title": "Pale Fog",
+          "description": "Slow charcoal fog with faint crimson stars adrift"
+        }
+      ],
+      "hint": "Only those who gather all the pieces may take the final seat."
     }
   ]
 }

@@ -418,6 +418,35 @@ internal fun achievementTextResourceRefs(achievementId: String): AchievementText
             AYMR.strings.achievement_save_5_quotes_hint_obvious,
         )
 
+        "secret_empty_chair" -> text(
+            AYMR.strings.achievement_secret_empty_chair_title,
+            AYMR.strings.achievement_secret_empty_chair_desc,
+            AYMR.strings.achievement_secret_empty_chair_hint_vague,
+            AYMR.strings.achievement_secret_empty_chair_hint_direct,
+            AYMR.strings.achievement_secret_empty_chair_hint_obvious,
+        )
+        "secret_crystal_gaze" -> text(
+            AYMR.strings.achievement_secret_crystal_gaze_title,
+            AYMR.strings.achievement_secret_crystal_gaze_desc,
+            AYMR.strings.achievement_secret_crystal_gaze_hint_vague,
+            AYMR.strings.achievement_secret_crystal_gaze_hint_direct,
+            AYMR.strings.achievement_secret_crystal_gaze_hint_obvious,
+        )
+        "secret_veil_watcher" -> text(
+            AYMR.strings.achievement_secret_veil_watcher_title,
+            AYMR.strings.achievement_secret_veil_watcher_desc,
+            AYMR.strings.achievement_secret_veil_watcher_hint_vague,
+            AYMR.strings.achievement_secret_veil_watcher_hint_direct,
+            AYMR.strings.achievement_secret_veil_watcher_hint_obvious,
+        )
+        "secret_final_seat" -> text(
+            AYMR.strings.achievement_secret_final_seat_title,
+            AYMR.strings.achievement_secret_final_seat_desc,
+            AYMR.strings.achievement_secret_final_seat_hint_vague,
+            AYMR.strings.achievement_secret_final_seat_hint_direct,
+            AYMR.strings.achievement_secret_final_seat_hint_obvious,
+        )
+
         else -> AchievementTextResourceRefs(
             title = null,
             description = null,

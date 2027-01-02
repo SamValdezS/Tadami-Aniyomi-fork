@@ -1227,6 +1227,8 @@
     <string name="treasury_title_deep_reader_desc">Mostrar un título de lectura inmersiva debajo de tu apodo</string>
     <string name="treasury_title_rank_4_title">Rango IV: Veterano</string>
     <string name="treasury_title_rank_4_desc">Mostrar tu título de rango Veterano debajo de tu apodo</string>
+    <string name="treasury_title_out_of_era_title">El que no pertenece a esta era</string>
+    <string name="treasury_title_out_of_era_desc">Mostrar un título de una era prohibida debajo de tu apodo</string>
     <string name="treasury_reward_aurora_crown_description">Estilo majestuoso para tu apodo, con una brillante corona dorada.</string>
     <string name="treasury_reward_glitch_rune_description">Efecto de runas corruptas para tu apodo, con pulsaciones de interferencia digital.</string>
     <string name="treasury_reward_glitch_rune_red_title">Efecto de interferencia carmesí para el apodo</string>
@@ -1239,6 +1241,8 @@
     <string name="treasury_nickname_shadow_crown_desc">La corona de un monarca oscuro como distintivo de las recompensas secretas</string>
     <string name="treasury_nickname_rank_sigils_title">Efecto de sellos de rango para el apodo</string>
     <string name="treasury_nickname_rank_sigils_desc">Sellos de prestigio del camino de ascensión</string>
+    <string name="treasury_nickname_desfase_era_title">Efecto de eco fuera de era para el apodo</string>
+    <string name="treasury_nickname_desfase_era_desc">Un eco translúcido gris niebla de tu apodo flota fuera de fase</string>
     <string name="treasury_reward_glitch_frame_red_title">Marco carmesí para el avatar</string>
     <string name="treasury_reward_glitch_frame_red_description">Anillo rojo de interferencia parpadeante con distorsiones de bloques blancos horizontales</string>
     <string name="treasury_reward_neon_frame_description">Marco de neón animado con un destello eléctrico que recorre el avatar.</string>
@@ -1252,6 +1256,8 @@
     <string name="treasury_frame_hybrid_scroll_desc">Un marco de manuscrito digital para quienes dominan el anime y las novelas</string>
     <string name="treasury_frame_ascendant_title">Marco de ascensión</string>
     <string name="treasury_frame_ascendant_desc">Marco blanco y dorado para los rangos más altos</string>
+    <string name="treasury_frame_crimson_astrolabe_title">Marco del astrolabe carmesí</string>
+    <string name="treasury_frame_crimson_astrolabe_desc">Doble borde de oro envejecido con un anillo orbital lento y cuentas carmesíes</string>
     <string name="treasury_reward_orbit_badge_description">Efecto orbital que rodea el apodo de Inicio.</string>
     <string name="treasury_reward_crown_badge_description">Efecto de corona para un encabezado de Inicio más majestuoso.</string>
     <string name="treasury_reward_shuriken_badge_description">Efecto de bordes afilados que da a tu perfil un estilo de videojuego arcade.</string>
@@ -1273,6 +1279,8 @@
     <string name="treasury_bg_shadow_realm_desc">Un abismo en remolino donde la luz y el tiempo pierden su significado.</string>
     <string name="treasury_bg_event_horizon_title">Biblioteca del horizonte de sucesos</string>
     <string name="treasury_bg_event_horizon_desc">Una escena cinematográfica de una singularidad con anillos de distorsión óptica, fragmentos de archivos a la deriva, portales con efecto de paralaje y movimientos sutiles.</string>
+    <string name="treasury_bg_pale_fog_title">Niebla pálida</string>
+    <string name="treasury_bg_pale_fog_desc">Niebla lenta de carbón con débiles estrellas carmesíes a la deriva</string>
     <string name="treasury_reward_void_weeping_red_title">Vacío lloroso</string>
     <string name="treasury_reward_void_weeping_red_description">Un ojo vivo y lloroso que derrama lágrimas carmesí de sangre digital en el vacío</string>
     <string name="treasury_bg_ink_water_title">Tinta en el agua</string>
@@ -1316,6 +1324,7 @@
     <string name="treasury_tagline_void_red">Fusión del núcleo de la unidad 01</string>
     <string name="treasury_tagline_aurora_prime">Resplandor cósmico y etéreo de las auroras boreales</string>
     <string name="treasury_tagline_lattice_protocol">La estructura bajo la envoltura</string>
+    <string name="treasury_tagline_yellow_black_sovereign">Niebla victoriana, oro de tarot y el silencio entre eras</string>
     <string name="treasury_themes_subtitle">Temas exclusivos. Toca la portada para aplicar su ambientación.</string>
     <string name="treasury_fallback_achievement">Logro</string>
     <string name="treasury_exclusive_active">Exclusivo activo</string>
@@ -1468,6 +1477,7 @@
     <string name="aurora_nickname_effect_trinity_prism">Prisma de la Trinidad (Tesoro)</string>
     <string name="aurora_nickname_effect_shadow_crown">Corona de sombras (Tesoro)</string>
     <string name="aurora_nickname_effect_rank_sigils">Sellos de rango (Tesoro)</string>
+    <string name="aurora_nickname_effect_desfase_era">Eco fuera de era</string>
     <string name="aurora_nickname_effect_hearts">Corazones</string>
     <string name="aurora_nickname_effect_kawaii">Kawaii</string>
     <string name="aurora_nickname_effect_moon">Luna</string>
@@ -2125,6 +2135,27 @@
     <string name="achievement_secret_weeb_awakening_hint_direct">Tu biblioteca debe abarcar manga, anime y novelas.</string>
     <string name="achievement_secret_weeb_awakening_hint_obvious">Reúne 50 títulos o más entre los tres formatos: manga, anime y novelas.</string>
     <string name="achievement_secret_weeb_awakening_hint_vague">Abraza la cultura en todas sus formas.</string>
+    <!-- Rey del Amarillo y el Negro secrets -->
+    <string name="achievement_secret_empty_chair_title">La silla vacía</string>
+    <string name="achievement_secret_empty_chair_desc">Mantén una racha de 5 días sin fallar ninguno</string>
+    <string name="achievement_secret_empty_chair_hint_vague">Una silla vacía aguarda en silencio...</string>
+    <string name="achievement_secret_empty_chair_hint_direct">La silla solo aparece para quien acude cada día.</string>
+    <string name="achievement_secret_empty_chair_hint_obvious">Mantén una racha de 5 días leyendo o viendo.</string>
+    <string name="achievement_secret_crystal_gaze_title">El cristal devuelve la mirada</string>
+    <string name="achievement_secret_crystal_gaze_desc">Toca el logotipo de la app 25 veces</string>
+    <string name="achievement_secret_crystal_gaze_hint_vague">El cristal siempre devuelve la mirada.</string>
+    <string name="achievement_secret_crystal_gaze_hint_direct">Algunos reflejos responden al toque persistente.</string>
+    <string name="achievement_secret_crystal_gaze_hint_obvious">Toca el logotipo de la app 25 veces para encontrarte con la mirada del cristal.</string>
+    <string name="achievement_secret_veil_watcher_title">Vigía del velo</string>
+    <string name="achievement_secret_veil_watcher_desc">Lee o ve 300 capítulos o episodios en total</string>
+    <string name="achievement_secret_veil_watcher_hint_vague">A veces el velo no se aparta con fuerza, sino mirando donde nadie mira.</string>
+    <string name="achievement_secret_veil_watcher_hint_direct">El velo se adelgaza para quien sigue leyendo y viendo.</string>
+    <string name="achievement_secret_veil_watcher_hint_obvious">Lee o ve 300 capítulos o episodios en total entre manga, anime y novelas.</string>
+    <string name="achievement_secret_final_seat_title">El asiento final</string>
+    <string name="achievement_secret_final_seat_desc">Desbloquea 40 logros</string>
+    <string name="achievement_secret_final_seat_hint_vague">Solo quien reúne las piezas puede sentarse al final.</string>
+    <string name="achievement_secret_final_seat_hint_direct">La mesa recuerda cada logro que has reclamado.</string>
+    <string name="achievement_secret_final_seat_hint_obvious">Desbloquea 40 logros para ocupar tu asiento en la mesa final.</string>
     <string name="achievement_void_broadcast_unlocked_hint_direct">El mar carmesí espera su llamada. Pronuncia el nombre de la catástrofe en el lugar donde se buscan todos los mundos.</string>
     <string name="achievement_void_broadcast_unlocked_hint_obvious">Escribe Third Impact en la búsqueda global para fundir los fusibles del núcleo.</string>
     <string name="backup_discovery_data">Títulos ocultos, etiquetas y señales de preferencias de Para ti</string>
@@ -2246,6 +2277,7 @@
     <string name="theme_sakura_noir">Eclipse de sakura</string>
     <string name="theme_nebula_tide">Marea astral</string>
     <string name="theme_event_horizon">Horizonte de sucesos</string>
+    <string name="theme_yellow_black_sovereign">Rey del Amarillo y el Negro</string>
     <string name="action_hide_from_home_hub">Ocultar de la pantalla de inicio</string>
     <string name="label_novel_library">Biblioteca de novelas</string>
     <string name="novel_reader_settings_title">Para esta fuente</string>
