@@ -51,6 +51,7 @@ import eu.kanade.presentation.theme.colorscheme.TidalWaveColorScheme
 import eu.kanade.presentation.theme.colorscheme.TokyoNightColorScheme
 import eu.kanade.presentation.theme.colorscheme.VoidRedColorScheme
 import eu.kanade.presentation.theme.colorscheme.WinterHearthColorScheme
+import eu.kanade.presentation.theme.colorscheme.YellowBlackSovereignColorScheme
 import eu.kanade.presentation.theme.colorscheme.YinYangColorScheme
 import eu.kanade.presentation.theme.colorscheme.YotsubaColorScheme
 import tachiyomi.presentation.core.util.collectAsState
@@ -262,6 +263,7 @@ internal val colorSchemes: Map<AppTheme, BaseColorScheme> = mapOf(
     AppTheme.VOID_RED to VoidRedColorScheme,
     AppTheme.AURORA_PRIME to AuroraPrimeColorScheme,
     AppTheme.LATTICE_PROTOCOL to LatticeProtocolColorScheme,
+    AppTheme.YELLOW_BLACK_SOVEREIGN to YellowBlackSovereignColorScheme,
 )
 
 @Composable

@@ -11,6 +11,7 @@ private val previewAuraUnlockables = setOf(
     "aura_shadow_monarch",
     "aura_ascendant_gold",
     "aura_void_broadcast_red",
+    "aura_spirit_vision",
 )
 
 private val previewPresetUnlockables = setOf(
@@ -19,6 +20,7 @@ private val previewPresetUnlockables = setOf(
     "title_closer",
     "title_deep_reader",
     "title_rank_4",
+    "title_out_of_era",
     "profile_nickname_effect_aurora_crown",
     "profile_nickname_effect_glitch_rune",
     "profile_nickname_effect_glitch_rune_red",
@@ -26,6 +28,7 @@ private val previewPresetUnlockables = setOf(
     "profile_nickname_effect_trinity_prism",
     "profile_nickname_effect_shadow_crown",
     "profile_nickname_effect_rank_sigils",
+    "profile_desfase_era",
     "avatar_frame_neon",
     "avatar_frame_hologram",
     "avatar_frame_prismatic",
@@ -34,6 +37,7 @@ private val previewPresetUnlockables = setOf(
     "avatar_frame_hybrid_scroll",
     "avatar_frame_ascendant",
     "avatar_frame_glitch_red",
+    "avatar_crimson_astrolabe",
     "home_badge_orbit",
     "home_badge_crown",
     "home_badge_shuriken",
@@ -49,6 +53,7 @@ private val previewPresetUnlockables = setOf(
     "special_background_event_horizon_library",
     "special_background_void_weeping_red",
     "special_background_ink_water",
+    "special_pale_fog",
     "special_tab_glow",
 )
 

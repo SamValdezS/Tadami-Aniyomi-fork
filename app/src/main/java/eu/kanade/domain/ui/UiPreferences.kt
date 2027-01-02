@@ -256,7 +256,7 @@ class UiPreferences(
 
     fun enabledAuras() = preferenceStore.getStringSet("enabled_auras", emptySet())
 
-    fun debugBypassTreasuryLocks() = preferenceStore.getBoolean("debug_bypass_treasury_locks", false)
+    fun debugBypassTreasuryLocks() = preferenceStore.getBoolean("debug_bypass_treasury_locks", true)
 
     fun showSeasonTabs() = preferenceStore.getBoolean("show_season_tabs", true)
 
