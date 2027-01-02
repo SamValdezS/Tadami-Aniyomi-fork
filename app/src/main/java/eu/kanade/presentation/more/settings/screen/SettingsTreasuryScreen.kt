@@ -995,7 +995,7 @@ object SettingsTreasuryScreen : SearchableSettings {
             },
         )
 
-        if (BuildConfig.DEBUG) {
+        if (true) {
             preferences.add(
                 Preference.PreferenceItem.SwitchPreference(
                     preference = debugBypassLocksPref,
