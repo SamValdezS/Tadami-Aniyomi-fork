@@ -38,6 +38,7 @@ enum class AppTheme(
     VOID_RED(AYMR.strings.theme_void_red, isHidden = true),
     AURORA_PRIME(AYMR.strings.theme_aurora_prime, isHidden = true),
     LATTICE_PROTOCOL(AYMR.strings.theme_lattice_protocol, isHidden = true),
+    YELLOW_BLACK_SOVEREIGN(AYMR.strings.theme_yellow_black_sovereign, isHidden = true),
 
     // Deprecated
     DARK_BLUE(null),

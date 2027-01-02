@@ -827,12 +827,14 @@ private fun HomeHubProfileHeaderCanvas(
                             if (profileTitleKey == tachiyomi.domain.easteregg.crystal.CrystalMemorialIds.TITLE) {
                                 eu.kanade.presentation.easteregg.crystal.CrystalProfileTitle()
                             } else if (profileTitleKey != "none") {
+                                val profileTitleText = homeProfileTitleDisplayName(profileTitleKey)
                                 Text(
-                                    text = homeProfileTitleDisplayName(profileTitleKey),
+                                    text = profileTitleText,
                                     style = MaterialTheme.typography.labelSmall,
                                     fontWeight = FontWeight.Black,
                                     color = colors.accent,
-                                    maxLines = 1,
+                                    // Long treasury titles (e.g. "El que no pertenece a esta era") get two lines.
+                                    maxLines = if (profileTitleText.length > 20) 2 else 1,
                                     overflow = TextOverflow.Ellipsis,
                                     textAlign = if (nicknameAlignRight) TextAlign.End else TextAlign.Start,
                                 )
@@ -1180,6 +1182,7 @@ private fun homeProfileTitleDisplayName(titleId: String): String {
         "title_closer" -> stringResource(AYMR.strings.treasury_title_closer_title)
         "title_deep_reader" -> stringResource(AYMR.strings.treasury_title_deep_reader_title)
         "title_rank_4" -> stringResource(AYMR.strings.treasury_title_rank_4_title)
+        "title_out_of_era" -> stringResource(AYMR.strings.treasury_title_out_of_era_title)
         else -> titleId.removePrefix("title_").replace("_", " ").replaceFirstChar {
             if (it.isLowerCase()) it.titlecase() else it.toString()
         }

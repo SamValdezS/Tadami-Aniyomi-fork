@@ -1706,6 +1706,14 @@
     <string name="unlockable_theme_LATTICE_PROTOCOL">Tema Protocolo de retícula</string>
     <string name="unlockable_special_navbar_aurora_celestial">Navegación celestial</string>
     <string name="unlockable_special_navbar_lattice_circuit">Borde de circuito</string>
+    <!-- Rey del Amarillo y el Negro unlockables -->
+    <string name="unlockable_theme_YELLOW_BLACK_SOVEREIGN">Tema Rey del Amarillo y el Negro</string>
+    <string name="unlockable_aura_spirit_vision">Aura de visión espiritual</string>
+    <string name="unlockable_aura_spirit_vision_desc">Espectro frío de índigo pálido con un sutil halo de oro envejecido</string>
+    <string name="unlockable_title_out_of_era">Título fuera de era</string>
+    <string name="unlockable_profile_desfase_era">Efecto de eco fuera de era para el apodo</string>
+    <string name="unlockable_avatar_crimson_astrolabe">Marco de avatar del astrolabe carmesí</string>
+    <string name="unlockable_special_pale_fog">Niebla pálida</string>
     <!-- Download engine -->
     <string name="download_engine_title">Motor de descargas</string>
     <string name="download_engine_active">Activas</string>

@@ -508,6 +508,7 @@
     <string name="theme_sakura_noir">Sakura Eclipse</string>
     <string name="theme_nebula_tide">Astral Tide</string>
     <string name="theme_event_horizon">Event Horizon</string>
+    <string name="theme_yellow_black_sovereign">Sovereign of Yellow and Black</string>
     <string name="pref_library_rows">List size</string>
     <!-- Reader section -->
     <string name="pref_preserve_reading_position">Preserve reading position on read chapters</string>
@@ -2542,6 +2543,8 @@
     <string name="treasury_title_deep_reader_desc">Display a deep-session reading title under your nickname</string>
     <string name="treasury_title_rank_4_title">Rank IV: Veteran</string>
     <string name="treasury_title_rank_4_desc">Display your Veteran rank title under your nickname</string>
+    <string name="treasury_title_out_of_era_title">The One Who Does Not Belong to This Era</string>
+    <string name="treasury_title_out_of_era_desc">Display a forbidden-era title under your nickname</string>
     <!-- Treasury new nickname effects -->
     <string name="treasury_nickname_trinity_prism_title">Trinity Prism Nickname Effect</string>
     <string name="treasury_nickname_trinity_prism_desc">Prismatic three-realm shimmer for the Home Hub nickname</string>
@@ -2549,6 +2552,8 @@
     <string name="treasury_nickname_shadow_crown_desc">A dark monarch crown signature for secret rewards</string>
     <string name="treasury_nickname_rank_sigils_title">Rank Sigils Nickname Effect</string>
     <string name="treasury_nickname_rank_sigils_desc">Prestige sigils for the ascension path</string>
+    <string name="treasury_nickname_desfase_era_title">Out-of-Era Echo Nickname Effect</string>
+    <string name="treasury_nickname_desfase_era_desc">A translucent fog-gray echo of your nickname drifts out of phase</string>
     <!-- Treasury new avatar frames -->
     <string name="treasury_frame_trinity_orbit_title">Trinity Orbit Frame</string>
     <string name="treasury_frame_trinity_orbit_desc">Three orbital arcs for cross-media legends</string>
@@ -2558,6 +2563,8 @@
     <string name="treasury_frame_hybrid_scroll_desc">A digital manuscript frame for anime-novel mastery</string>
     <string name="treasury_frame_ascendant_title">Ascendant Frame</string>
     <string name="treasury_frame_ascendant_desc">White-gold frame for the highest ranks</string>
+    <string name="treasury_frame_crimson_astrolabe_title">Crimson Astrolabe Frame</string>
+    <string name="treasury_frame_crimson_astrolabe_desc">Double aged-gold border with a slow orbital ring and crimson beads</string>
     <!-- Treasury new home badges -->
     <string name="treasury_badge_trinity_title">Trinity Badge</string>
     <string name="treasury_badge_trinity_desc">Three-realm mark for the Home Hub</string>
@@ -2583,6 +2590,8 @@
     <string name="treasury_bg_ink_water_desc">Living ink blooming through water — the Quotes screen ambience for the whole app.</string>
     <string name="treasury_bg_event_horizon_title">Event Horizon Library</string>
     <string name="treasury_bg_event_horizon_desc">A cinematic singularity scene with lensing rings, drifting archive shards, parallax gates, and restrained motion.</string>
+    <string name="treasury_bg_pale_fog_title">Pale Fog</string>
+    <string name="treasury_bg_pale_fog_desc">Slow charcoal fog with faint crimson stars adrift</string>
     <!-- Treasury misc -->
     <string name="treasury_nickname_preview">Nickname Preview</string>
     <string name="treasury_default_user_name">User Name</string>
@@ -2639,6 +2648,28 @@
     <string name="achievement_secret_harem_king_hint_vague">A crowd of admirers is gathering.</string>
     <string name="achievement_secret_harem_king_hint_direct">Surround yourself with a certain popular anime trope in library.</string>
     <string name="achievement_secret_harem_king_hint_obvious">Collect 20 titles with the \'Harem\' genre.</string>
+
+    <!-- Rey del Amarillo y el Negro secrets -->
+    <string name="achievement_secret_empty_chair_title">The Empty Chair</string>
+    <string name="achievement_secret_empty_chair_desc">Keep a 5-day streak without missing a single day</string>
+    <string name="achievement_secret_empty_chair_hint_vague">An empty chair waits in silence...</string>
+    <string name="achievement_secret_empty_chair_hint_direct">The chair only appears to those who show up every day.</string>
+    <string name="achievement_secret_empty_chair_hint_obvious">Keep a 5-day reading or watching streak.</string>
+    <string name="achievement_secret_crystal_gaze_title">The Crystal Gazes Back</string>
+    <string name="achievement_secret_crystal_gaze_desc">Click the app logo 25 times</string>
+    <string name="achievement_secret_crystal_gaze_hint_vague">The crystal always gives back the gaze.</string>
+    <string name="achievement_secret_crystal_gaze_hint_direct">Some reflections answer persistent touch.</string>
+    <string name="achievement_secret_crystal_gaze_hint_obvious">Click the app logo 25 times to meet the eyes of the crystal.</string>
+    <string name="achievement_secret_veil_watcher_title">Watcher of the Veil</string>
+    <string name="achievement_secret_veil_watcher_desc">Read or watch 300 chapters or episodes in total</string>
+    <string name="achievement_secret_veil_watcher_hint_vague">Sometimes the veil does not part by force, but by looking where no one looks.</string>
+    <string name="achievement_secret_veil_watcher_hint_direct">The veil thins for those who keep reading and watching.</string>
+    <string name="achievement_secret_veil_watcher_hint_obvious">Read or watch 300 chapters or episodes in total across manga, anime, and novels.</string>
+    <string name="achievement_secret_final_seat_title">The Final Seat</string>
+    <string name="achievement_secret_final_seat_desc">Unlock 40 achievements</string>
+    <string name="achievement_secret_final_seat_hint_vague">Only those who gather all the pieces may take the final seat.</string>
+    <string name="achievement_secret_final_seat_hint_direct">The table remembers every achievement you have claimed.</string>
+    <string name="achievement_secret_final_seat_hint_obvious">Unlock 40 achievements to take your seat at the final table.</string>
 
     <string name="achievement_secret_isekai_truck_hint_vague">Watch out for heavy traffic!</string>
     <string name="achievement_secret_isekai_truck_hint_direct">A portal to another world is opened by a famous vehicle.</string>
@@ -3138,6 +3169,7 @@
     <string name="aurora_nickname_effect_trinity_prism">Trinity Prism (Treasury)</string>
     <string name="aurora_nickname_effect_shadow_crown">Shadow Crown (Treasury)</string>
     <string name="aurora_nickname_effect_rank_sigils">Rank Sigils (Treasury)</string>
+    <string name="aurora_nickname_effect_desfase_era">Out-of-Era Echo</string>
     <string name="treasury_reward_glitch_frame_red_title">Crimson Avatar Frame</string>
     <string name="treasury_reward_glitch_frame_red_description">Flickering red static ring with white horizontal block distortions</string>
 
@@ -3405,6 +3437,7 @@
     <!-- Lattice Resonance (hidden) -->
     <string name="theme_lattice_protocol">Lattice Protocol</string>
     <string name="treasury_tagline_lattice_protocol">The frame beneath the shell</string>
+    <string name="treasury_tagline_yellow_black_sovereign">Victorian fog, tarot gold, and the silence between eras</string>
     <string name="lattice_carrier_node_a11y">Service node</string>
     <string name="lattice_carrier_latched">CARRIER %1$d/3 LATCHED</string>
     <string name="lattice_carrier_signal">SIGNAL LATCHED</string>

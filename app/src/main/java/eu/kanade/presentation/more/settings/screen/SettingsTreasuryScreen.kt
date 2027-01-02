@@ -237,6 +237,15 @@ object SettingsTreasuryScreen : SearchableSettings {
                 onApply = { userProfilePreferences.profileTitle().set("title_rank_4") },
                 onDeactivate = { userProfilePreferences.profileTitle().set("none") },
             ),
+            TreasuryPreset(
+                unlockableId = "title_out_of_era",
+                title = stringResource(AYMR.strings.treasury_title_out_of_era_title),
+                description = stringResource(AYMR.strings.treasury_title_out_of_era_desc),
+                accentColor = Color(0xFF9EA5B0),
+                isActive = { profileTitleKey == "title_out_of_era" },
+                onApply = { userProfilePreferences.profileTitle().set("title_out_of_era") },
+                onDeactivate = { userProfilePreferences.profileTitle().set("none") },
+            ),
         )
 
         val profileEffectPresets = listOf(
@@ -328,6 +337,15 @@ object SettingsTreasuryScreen : SearchableSettings {
                 accentColor = Color(0xFFFFE08A),
                 isActive = { nicknameEffectKey == "rank_sigils" },
                 onApply = { userProfilePreferences.nicknameEffect().set("rank_sigils") },
+                onDeactivate = { userProfilePreferences.nicknameEffect().set("none") },
+            ),
+            TreasuryPreset(
+                unlockableId = "profile_desfase_era",
+                title = stringResource(AYMR.strings.treasury_nickname_desfase_era_title),
+                description = stringResource(AYMR.strings.treasury_nickname_desfase_era_desc),
+                accentColor = Color(0xFF9EA5B0),
+                isActive = { nicknameEffectKey == "desfase_era" },
+                onApply = { userProfilePreferences.nicknameEffect().set("desfase_era") },
                 onDeactivate = { userProfilePreferences.nicknameEffect().set("none") },
             ),
         )
@@ -423,6 +441,16 @@ object SettingsTreasuryScreen : SearchableSettings {
                 accentColor = Color(0xFFFFE08A),
                 isActive = { avatarFrameStyleKey == "ascendant" },
                 onApply = { userProfilePreferences.avatarFrameStyle().set("ascendant") },
+                onDeactivate = { userProfilePreferences.avatarFrameStyle().set("none") },
+            ),
+            TreasuryPreset(
+                unlockableId = "avatar_crimson_astrolabe",
+                title = stringResource(AYMR.strings.treasury_frame_crimson_astrolabe_title),
+                description = stringResource(AYMR.strings.treasury_frame_crimson_astrolabe_desc),
+                lockedRiddle = stringResource(AYMR.strings.achievement_secret_crystal_gaze_hint_vague),
+                accentColor = Color(0xFFC4A25A),
+                isActive = { avatarFrameStyleKey == "crimson_astrolabe" },
+                onApply = { userProfilePreferences.avatarFrameStyle().set("crimson_astrolabe") },
                 onDeactivate = { userProfilePreferences.avatarFrameStyle().set("none") },
             ),
         )
@@ -592,6 +620,16 @@ object SettingsTreasuryScreen : SearchableSettings {
                 accentColor = Color(0xFF6C7CE0),
                 isActive = { specialBackgroundStyleKey == "ink_water" },
                 onApply = { uiPreferences.specialBackgroundStyle().set("ink_water") },
+                onDeactivate = { uiPreferences.specialBackgroundStyle().set("none") },
+            ),
+            TreasuryPreset(
+                unlockableId = "special_pale_fog",
+                title = stringResource(AYMR.strings.treasury_bg_pale_fog_title),
+                description = stringResource(AYMR.strings.treasury_bg_pale_fog_desc),
+                lockedRiddle = stringResource(AYMR.strings.achievement_secret_final_seat_hint_vague),
+                accentColor = Color(0xFF9EA5B0),
+                isActive = { specialBackgroundStyleKey == "pale_fog" },
+                onApply = { uiPreferences.specialBackgroundStyle().set("pale_fog") },
                 onDeactivate = { uiPreferences.specialBackgroundStyle().set("none") },
             ),
         )
@@ -2040,6 +2078,14 @@ private fun TreasuryThemeSelector(
             rarity = AYMR.strings.treasury_exclusive_rarity_mythic,
             tagline = AYMR.strings.treasury_tagline_lattice_protocol,
             accentColor = Color(0xFF0095AE), // Lattice deep signal cyan
+            isSecret = true,
+        ),
+        TreasuryExclusiveThemeSpec(
+            theme = AppTheme.YELLOW_BLACK_SOVEREIGN,
+            rarity = AYMR.strings.treasury_exclusive_rarity_mythic,
+            tagline = AYMR.strings.treasury_tagline_yellow_black_sovereign,
+            accentColor = Color(0xFFC4A25A), // Aged tarot gold
+            lockedRiddle = AYMR.strings.achievement_secret_final_seat_hint_vague,
             isSecret = true,
         ),
     )

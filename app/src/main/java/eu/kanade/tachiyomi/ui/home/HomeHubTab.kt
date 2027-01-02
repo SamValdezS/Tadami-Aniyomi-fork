@@ -667,6 +667,7 @@ internal enum class NicknameEffectPreset(val key: String) {
     TrinityPrism("trinity_prism"),
     ShadowCrown("shadow_crown"),
     RankSigils("rank_sigils"),
+    EraEcho("desfase_era"),
     ;
 
     companion object {
@@ -1725,6 +1726,7 @@ private fun applyNicknameEffect(text: String, effect: NicknameEffectPreset): Str
         NicknameEffectPreset.TrinityPrism -> text
         NicknameEffectPreset.ShadowCrown -> text
         NicknameEffectPreset.RankSigils -> text
+        NicknameEffectPreset.EraEcho -> text
     }
 }
 
@@ -1772,6 +1774,7 @@ private fun NicknameEffectPreset.label(): String {
         NicknameEffectPreset.TrinityPrism -> stringResource(AYMR.strings.aurora_nickname_effect_trinity_prism)
         NicknameEffectPreset.ShadowCrown -> stringResource(AYMR.strings.aurora_nickname_effect_shadow_crown)
         NicknameEffectPreset.RankSigils -> stringResource(AYMR.strings.aurora_nickname_effect_rank_sigils)
+        NicknameEffectPreset.EraEcho -> stringResource(AYMR.strings.aurora_nickname_effect_desfase_era)
     }
 }
 
@@ -1795,6 +1798,7 @@ private fun nicknameEffectPickerPresets(): List<NicknameEffectPreset> {
         NicknameEffectPreset.TrinityPrism,
         NicknameEffectPreset.ShadowCrown,
         NicknameEffectPreset.RankSigils,
+        NicknameEffectPreset.EraEcho,
     )
 }
 

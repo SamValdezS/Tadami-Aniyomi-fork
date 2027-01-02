@@ -547,6 +547,7 @@ internal fun resolveAuroraSpecialBackgroundDispatchKey(
         "deep_space_archive",
         "shadow_realm",
         "neon_orbit",
+        "pale_fog",
         -> styleKey
         else -> null
     }
@@ -608,6 +609,7 @@ private fun AuroraSpecialBackgroundCanvas(
         "deep_space_archive" -> AuroraDeepSpaceArchiveBackground(colors = colors, animate = animate)
         "shadow_realm" -> AuroraShadowRealmBackground(colors = colors, animate = animate)
         "neon_orbit" -> AuroraNeonOrbitBackground(colors = colors, animate = animate)
+        "pale_fog" -> AuroraPaleFogBackground(colors = colors, animate = animate)
         null -> Unit
     }
 }
@@ -646,6 +648,46 @@ private fun AuroraVoidWeepingRedBackground(
                     },
                     center = center,
                     radius = size.minDimension * 0.75f,
+                ),
+            )
+        }
+    }
+}
+
+@Composable
+private fun AuroraPaleFogBackground(
+    colors: eu.kanade.presentation.theme.AuroraColors,
+    animate: Boolean,
+) {
+    val timeMillisState = rememberAuroraSpecialClockState(animate)
+    // RuntimeShader (AGSL) only exists on API 33+. Keep all references isolated in
+    // PaleFogShader so the class is never loaded/verified on older devices.
+    val paleFog = remember {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            PaleFogShader.getInstance()
+        } else {
+            null
+        }
+    }
+    Canvas(modifier = Modifier.fillMaxSize()) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && paleFog != null) {
+            val time = resolveAuroraSpecialElapsedSeconds(
+                timeMillis = timeMillisState.longValue,
+                animate = animate,
+                staticFallbackSeconds = 0f,
+            )
+            with(paleFog) { drawPaleFog(light = !colors.isDark, time = time) }
+        } else {
+            // Fallback < Android 13: static charcoal fog gradient
+            drawRect(
+                brush = Brush.radialGradient(
+                    colors = if (colors.isDark) {
+                        listOf(Color(0xFF1A1C24), Color(0xFF121419), Color(0xFF0D0E12))
+                    } else {
+                        listOf(Color(0xFFF4F1E8), Color(0xFFECE8DF), Color(0xFFE2DED3))
+                    },
+                    center = center,
+                    radius = size.minDimension * 0.8f,
                 ),
             )
         }

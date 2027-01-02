@@ -1801,6 +1801,14 @@
     <string name="unlockable_theme_LATTICE_PROTOCOL">Lattice Protocol Theme</string>
     <string name="unlockable_special_navbar_aurora_celestial">Celestial Navigation</string>
     <string name="unlockable_special_navbar_lattice_circuit">Circuit Edge</string>
+    <!-- Rey del Amarillo y el Negro unlockables -->
+    <string name="unlockable_theme_YELLOW_BLACK_SOVEREIGN">Sovereign of Yellow and Black Theme</string>
+    <string name="unlockable_aura_spirit_vision">Spirit Vision Aura</string>
+    <string name="unlockable_aura_spirit_vision_desc">Cold pale indigo spectrum with a subtle aged-gold halo</string>
+    <string name="unlockable_title_out_of_era">Out of Era Title</string>
+    <string name="unlockable_profile_desfase_era">Out-of-Era Echo Nickname Effect</string>
+    <string name="unlockable_avatar_crimson_astrolabe">Crimson Astrolabe Avatar Frame</string>
+    <string name="unlockable_special_pale_fog">Pale Fog</string>
 
     <!-- Download engine -->
     <string name="download_engine_title">Download Engine</string>

@@ -213,6 +213,12 @@ class AchievementRuleRegistry(
             WinterNightKeeperRule(),
             WinterTriptychRule(),
             WinterHearthKeeperRule(),
+
+            // Rey del Amarillo y el Negro secret achievements
+            StreakRule("secret_empty_chair"),
+            FeatureBasedRule("secret_crystal_gaze"),
+            QuantityRule("secret_veil_watcher", AchievementCategory.BOTH),
+            MetaRule("secret_final_seat"),
         )
     }
 
